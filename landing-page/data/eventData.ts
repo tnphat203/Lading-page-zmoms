@@ -217,9 +217,9 @@ export const schedule: {
     hospitals: [
       {
         city: "Hồ Chí Minh",
-        hospital: "Bệnh viện ở khu vực quận 2",
+        hospital: "Bệnh viện Quốc Tế Mỹ",
         formUrl: "https://forms.gle/LRZ2YaG2HG5jaHES8",
-        status: "registering",
+        status: "completed",
         recapUrl: "",
       },
       {
